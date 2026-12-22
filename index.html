@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hardik Verma portfolio</title>
+<meta name="claude:search" content="Personal portfolio website of Hardik Verma, a software engineer who builds LLM agents, voice agents and search systems. Visitors read results, experience, projects, skills and contact links. Cobalt blue and pink, with a drawing of a phone running a voice agent. Also: developer portfolio, online resume, personal site.">
+<meta name="description" content="Hardik Verma, software engineer building LLM agents, voice agents and RAG systems on AWS and on device.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@500;700&family=Figtree:wght@400;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0d1130);--ink:light-dark(#10142e,#f1f2ff);--soft:light-dark(#4a4f6e,#b9bddd);--blue:light-dark(#2340e6,#2036bd);--link:light-dark(#2340e6,#ffb9d2);--pink:#ffc2d8;--panel:light-dark(#ffe3ed,#1a2050);--line:light-dark(#d5d8ea,#333a70);--sun:#ffe14d}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.num{font-family:"Familjen Grotesk",Figtree,system-ui,sans-serif;line-height:1.08;margin:0;text-wrap:balance;letter-spacing:-.015em}
+h1{font-size:clamp(36px,5.2vw,60px)}h2{font-size:clamp(30px,3.6vw,42px);margin-bottom:32px}h3{font-size:23px}
+p{margin:0;max-width:66ch}a{color:var(--link)}ul{margin:14px 0 0;padding-left:20px;max-width:70ch}li{margin-bottom:8px}
+:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+.band{padding:clamp(48px,6vw,88px) max(20px,calc((100vw - 1200px)/2),5vw)}
+.blue{background:var(--blue);color:#fff}.blue a{color:#fff}.pinkband{background:var(--panel)}
+nav{display:flex;flex-wrap:wrap;align-items:center;gap:0 22px;padding-block:12px!important}
+nav a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none}nav a:hover{text-decoration:underline}
+nav b{margin-right:auto;font-size:18px}
+.hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:32px;padding-block:0!important;overflow:hidden}
+.hero>div{padding-block:clamp(36px,6vw,84px)}
+.hero p{margin:22px 0 28px;font-size:18px;max-width:48ch}
+.hero svg{width:100%;height:auto;align-self:end;display:block;overflow:visible}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:99px;border:2px solid #fff;text-decoration:none;font-weight:600}
+.btn.main{background:var(--sun);border-color:var(--sun);color:#10142e}
+.wave rect{transform-box:fill-box;transform-origin:center;animation:w 1.5s ease-in-out infinite alternate}
+@keyframes w{to{transform:scaleY(.45)}}
+@media(prefers-reduced-motion:reduce){.wave rect{animation:none}html{scroll-behavior:auto}}
+.res{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px}
+.num{font-size:clamp(52px,7vw,84px);font-weight:700;color:var(--link)}
+.bar{height:26px;border-radius:4px;margin-top:4px}.was{background:var(--line)}.now{background:var(--link)}
+.res small{display:block;font-size:14px;margin-top:12px;color:var(--soft)}.res p{margin:8px 0;min-height:3.1em}
+.job{display:grid;grid-template-columns:230px minmax(0,1fr);gap:12px 40px;padding-block:28px;border-top:1px solid var(--line)}
+.job span,.meta{color:var(--soft)}
+.proj{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:48px 40px}
+.proj svg{display:block;width:100%;height:auto;border-radius:14px;margin-bottom:18px}
+.proj p{margin-top:8px}.meta{font-size:15px}
+dl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 40px;margin:0}dt{font-weight:600}dd{margin:4px 0 0;color:var(--soft)}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:48px 40px}.two h3{margin:0 0 4px}.two div>p{margin-bottom:20px}
+footer h2{margin-bottom:16px}.links{display:flex;flex-wrap:wrap;gap:4px 28px;margin-top:24px;font-size:18px}.links a{display:inline-flex;align-items:center;min-height:44px;overflow-wrap:anywhere}
+svg text{font-family:Figtree,system-ui,sans-serif;font-weight:600}
+@media(max-width:760px){.hero,.res,.proj,.two,.job{grid-template-columns:minmax(0,1fr)}.hero{gap:0}.hero>div{padding-bottom:20px}dl{grid-template-columns:repeat(2,minmax(0,1fr))}.job{gap:4px}.hero svg{max-width:480px;margin:auto}}
+@media(max-width:440px){dl{grid-template-columns:minmax(0,1fr)}nav b{width:100%}}
+</style></head><body>
+<header class="blue">
+<nav class="band" aria-label="Main"><b>Hardik Verma</b><a href="#work">Experience</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav>
+<section class="band hero"><div>
+<h1>I build AI agents for production, and for the phone in your hand</h1>
+<p>I’m Hardik Verma, a software engineer at CrossBo working on LLM agents, voice and WhatsApp agents, search and AWS services for a live AI product.</p>
+<div class="btns"><a class="btn main" href="#projects">See projects</a><a class="btn" href="https://github.com/import-hardik">GitHub</a></div></div>
+<svg viewBox="0 0 560 540" role="img" aria-label="Sound waves entering a phone, where speech detection, transcription and the language model all run locally">
+<circle cx="350" cy="330" r="270" fill="#ffc2d8"/>
+<g class="wave" id="wave" fill="#ffe14d"></g>
+<rect x="190" y="40" width="300" height="600" rx="46" fill="#10142e"/><rect x="194" y="44" width="292" height="600" rx="42" fill="none" stroke="#5b66a8" stroke-width="2"/>
+<rect x="204" y="54" width="272" height="600" rx="34" fill="#fff"/><rect x="295" y="68" width="90" height="24" rx="12" fill="#10142e"/>
+<g fill="#10142e" font-size="17"><rect x="222" y="118" width="236" height="84" rx="16" fill="#ffe14d"/><text x="240" y="152" font-size="20">Silero VAD</text><text x="240" y="180">Detects speech</text>
+<path d="M340 206v18m-8-8l8 9 8-9" fill="none" stroke="#10142e" stroke-width="3"/>
+<rect x="222" y="230" width="236" height="84" rx="16" fill="#ffc2d8"/><text x="240" y="264" font-size="20">Whisper.rn</text><text x="240" y="292">Turns it into text</text>
+<path d="M340 318v18m-8-8l8 9 8-9" fill="none" stroke="#10142e" stroke-width="3"/></g>
+<rect x="222" y="342" width="236" height="84" rx="16" fill="#2340e6"/><g fill="#fff" font-size="17"><text x="240" y="376" font-size="20">LiteRT</text><text x="240" y="404">Runs the LLM</text></g>
+<text x="340" y="474" text-anchor="middle" font-size="18" fill="#10142e">No network round trip</text>
+</svg></section></header>
+<main>
+<section class="band"><h2>Faster agents, far cheaper search</h2><div class="res" id="res"></div></section>
+<section class="band pinkband" id="work"><h2>Experience</h2>
+<article class="job"><span>May 2026 – Present<br>Full-time, remote</span><div><h3>Associate Software Designer, CrossBo</h3><ul>
+<li>Built an on-device mobile pipeline that runs speech detection, streaming transcription and LLM inference locally.</li>
+<li>Own the design and deployment of a multi-tier ReAct agent memory system that promotes and demotes facts across Redis, PostgreSQL and Weaviate.</li>
+<li>Design agent pipelines that record reasoning steps alongside tool calls, making multi-step decisions auditable across 500+ concurrent sessions.</li></ul></div></article>
+<article class="job"><span>Jun 2025 – May 2026<br>Remote (Dubai, UAE)</span><div><h3>Software Development Engineer Intern, CrossBo</h3><ul>
+<li>Migrated search from managed AWS OpenSearch to self-hosted Weaviate on existing EC2, tuning the HNSW index and queries.</li>
+<li>Improved retrieval precision by 35% over a keyword-search baseline with RAG pipelines on Weaviate, DynamoDB and PostgreSQL.</li>
+<li>Shipped an evaluation pipeline that automatically scores and flags faulty agent responses.</li>
+<li>Built real-time dashboards for LLM performance and user behavior across 10,000+ daily AI interactions.</li>
+<li>Added multilingual support across APIs, content and database schemas, opening 5 new language markets.</li>
+<li>Managed auto-scaling AWS deployments on Lambda, EC2 and S3 using the Serverless Framework.</li></ul></div></article>
+<article class="job"><span>Oct 2023 – Jun 2025<br>Agra, India</span><div><h3>Senior Coordinator, BYTE CLUB</h3><ul>
+<li>Led 40+ members of the Hindustan Coding Club and organized 10+ hackathons and competitions with 200+ participants.</li><li>Mentored 15+ juniors into their first internships.</li></ul></div></article></section>
+<section class="band" id="projects"><h2>Projects</h2><div class="proj">
+<article><svg viewBox="0 0 400 210" role="img" aria-label="A spoken request opening a booking screen"><rect width="400" height="210" fill="#2340e6"/><path d="M28 60a18 18 0 0118-18h150a18 18 0 0118 18v44a18 18 0 01-18 18H82l-24 24v-24H46a18 18 0 01-18-18z" fill="#ffe14d"/><text x="46" y="77" font-size="17" fill="#10142e">“Book a table</text><text x="46" y="101" font-size="17" fill="#10142e">for tonight”</text><path d="M224 86h32m-10-9l11 9-11 9" stroke="#fff" stroke-width="4" fill="none"/><rect x="272" y="28" width="104" height="200" rx="16" fill="#10142e"/><rect x="279" y="35" width="90" height="190" rx="10" fill="#fff"/><rect x="288" y="50" width="72" height="50" rx="6" fill="#ffc2d8"/><rect x="288" y="110" width="72" height="8" rx="4" fill="#c4c9e6"/><rect x="288" y="126" width="48" height="8" rx="4" fill="#c4c9e6"/><rect x="288" y="150" width="72" height="30" rx="15" fill="#2340e6"/><path d="M315 165l7 7 12-14" stroke="#fff" stroke-width="4" fill="none"/></svg>
+<h3>Voice-Controlled App Agent</h3><p class="meta">ElevenLabs, semantic search</p><p>Lets people operate an entire app by speaking: moving between screens, booking items and submitting requests. Semantic search finds items from natural-language descriptions.</p></article>
+<article><svg viewBox="0 0 400 210" role="img" aria-label="Messages to three hotel numbers routed to three separate agents"><rect width="400" height="210" fill="#ffc2d8"/><g stroke="#10142e" stroke-width="3" fill="none"><path d="M122 45C165 45 160 105 200 105S235 45 278 45M122 105h156M122 165c43 0 38-60 78-60s35 60 78 60"/></g><circle cx="200" cy="105" r="34" fill="#2340e6"/><text x="200" y="111" text-anchor="middle" font-size="16" fill="#fff">Router</text><g font-size="16" fill="#10142e"><g id="hot"></g></g></svg>
+<h3>Multi-Tenant WhatsApp Agent for Hotels</h3><p class="meta">WhatsApp Business Platform, LLM agents</p><p>Brings an AI agent to hotel guests on WhatsApp. Each hotel keeps its own number, and routing sends every message to the right hotel’s agent. I also completed the full WhatsApp Business setup.</p></article>
+<article><svg viewBox="0 0 400 210" role="img" aria-label="An Argo float drifting below the ocean surface"><defs><linearGradient id="sea" x2="0" y2="1"><stop stop-color="#3d6bf2"/><stop offset="1" stop-color="#15207a"/></linearGradient></defs><rect width="400" height="210" fill="#ffc2d8"/><circle cx="318" cy="44" r="24" fill="#ffe14d"/><path d="M0 62q50-16 100 0t100 0 100 0 100 0v148H0z" fill="url(#sea)"/><path d="M0 150q70-30 150 0t250-8v68H0z" fill="#101a66"/><path d="M200 34v44" stroke="#10142e" stroke-width="4"/><rect x="182" y="76" width="36" height="98" rx="16" fill="#ffe14d"/><path d="M204 76h-2q16 0 16 16v66q0 16-16 16z" fill="#e0b92a"/><rect x="176" y="96" width="48" height="9" rx="4" fill="#10142e"/><g fill="#a9bcff"><circle cx="248" cy="120" r="5"/><circle cx="260" cy="98" r="3"/><circle cx="150" cy="138" r="4"/></g></svg>
+<h3>Argo Floats Agentic AI</h3><p class="meta">Python, OpenAI APIs, open-source LLMs, multimodal AI, 2025</p><p>A multimodal agent system that switches between OpenAI and open-source models through one interface, with orchestration for multi-step reasoning and tool use. Won 1st place in the Smart India Hackathon 2025 internal round.</p></article>
+<article><svg viewBox="0 0 400 210" role="img" aria-label="Live call audio with a suspicious section flagged"><rect width="400" height="210" fill="#ffe14d"/><rect x="196" y="40" width="96" height="130" rx="12" fill="#ffc2d8" stroke="#10142e" stroke-width="3"/><g id="call"></g><rect x="172" y="22" width="144" height="34" rx="17" fill="#10142e"/><text x="244" y="45" text-anchor="middle" font-size="16" fill="#fff">Possible scam</text></svg>
+<h3>Scam Guard</h3><p class="meta">Python, NLP, Flask, real-time audio, 2024</p><p>Listens to live call audio, uses NLP classifiers to find scam patterns and alerts the person during the call, with sub-second inference. Won 1st place among 50+ teams at Hindustan College Innovation Day.</p></article>
+</div></section>
+<section class="band pinkband" id="skills"><h2>Skills</h2><dl id="sk"></dl></section>
+<section class="band two"><div><h2>Education</h2><h3>B.Tech, Computer Science and Engineering</h3><p class="meta">Hindustan College of Science and Technology, Agra<br>2022 – 2026, CGPA 8.11/10</p><h3>Intermediate (Class XII)</h3><p class="meta">Sumeet Rahul Goel Memorial, Agra<br>2021 – 2022, 90%</p></div>
+<div><h2>Awards and certification</h2><h3>Smart India Hackathon, internal round</h3><p class="meta">1st place in 2023 and 2025</p><h3>Innovation Day, Hindustan College</h3><p class="meta">1st place, 2024</p><h3>Full Stack Web Developer (Advanced)</h3><p class="meta">RCPL certification</p></div></section>
+</main>
+<footer class="band blue" id="contact"><h2>Get in touch</h2><p>I’m based in Agra, India, and work remotely. Email is the best way to reach me.</p><div class="links"><a href="mailto:import.hardik@gmail.com">import.hardik@gmail.com</a><a href="https://www.linkedin.com/in/hardik-verma-6b9a06257/">LinkedIn</a><a href="https://github.com/import-hardik">GitHub</a></div></footer>
+<script>{
+const $=i=>document.getElementById(i);
+$('wave').innerHTML=[30,64,110,170,120,210,150,90,130].map((h,i)=>`<rect x="${4+i*20}" y="${290-h/2}" width="11" height="${h}" rx="5.5" style="animation-delay:-${i*.27}s"/>`).join('');
+$('res').innerHTML=[['60%','lower p95 search latency','Moved from managed OpenSearch to self-hosted Weaviate.',40],['95%','lower search costs (approx.)','Ran search on EC2 servers we already had.',5],['40%','lower end-to-end agent latency','Removed serialization and I/O bottlenecks found in CloudWatch traces.',60]].map(([n,t,d,w])=>`<div><div class="num">${n}</div><h3>${t}</h3><p>${d}</p><small>Before</small><div class="bar was"></div><small>After</small><div class="bar now" style="width:${w}%"></div></div>`).join('');
+$('hot').innerHTML=['A','B','C'].map((h,i)=>`<rect x="22" y="${25+i*60}" width="100" height="40" rx="10" fill="#fff"/><text x="72" y="${51+i*60}" text-anchor="middle">Hotel ${h}</text><rect x="278" y="${25+i*60}" width="100" height="40" rx="10" fill="#ffe14d"/><text x="328" y="${51+i*60}" text-anchor="middle">Agent ${h}</text>`).join('');
+$('call').innerHTML=Array.from({length:23},(_,i)=>{const h=18+Math.abs(Math.sin(i*1.7)*46)+(i>10&&i<17?22:0);return `<rect x="${20+i*16}" y="${112-h/2}" width="8" height="${h}" rx="4" fill="${i>10&&i<17?'#2340e6':'#10142e'}"/>`}).join('');
+$('sk').innerHTML=[['Languages','Python, JavaScript, Java, Bash/Shell'],['LLMs and agents','Agentic AI, ReAct, tool calling, agent memory, LLM evaluation, OpenAI APIs'],['Search and retrieval','RAG, vector embeddings, semantic search, HNSW index tuning'],['Voice and on-device AI','ElevenLabs, Whisper, Silero VAD, LiteRT, Ollama'],['NLP','Text classification, real-time audio analysis, multilingual translation'],['Databases','PostgreSQL, DynamoDB, Redis, Valkey, Weaviate, OpenSearch'],['Cloud and DevOps','AWS (EC2, S3, Lambda, Amplify, CloudWatch), Serverless Framework, Docker, GitHub Actions'],['Backend','Flask, WhatsApp Business Platform, multi-tenant architecture'],['Tools','Git, Linux (Debian), Neovim, Jupyter Notebook, Claude Code, Cursor']].map(([a,b])=>`<div><dt>${a}</dt><dd>${b}</dd></div>`).join('');
+}</script></body></html>
